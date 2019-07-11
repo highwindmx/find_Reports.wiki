@@ -20,4 +20,4 @@ _**Path 为报告存放路径**_
 ![](https://raw.githubusercontent.com/highwindmx/find_Reports/master/wiki/Snipaste_2019-07-11_16-47-16.png)
 
 ### 4.开始使用
-从Excel表格中成列复制至左侧窗格，点击做下方查询核对，再点击右下方下载，即可在前述修改的目录中找到报告。
+从Excel表格中成列复制至左侧窗格，点击左下方查询并核对，再点击右下方“下载”，即可在前述修改的目录中找到报告。
